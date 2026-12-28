@@ -1,7 +1,7 @@
 # 01_download_data.R
 # Purpose: Download and save GEO data (GSE202853) from GEO.
 # input: Data is from GEO website
-# output: differential-gene-expression-project/data/GSE202853/GSE2902853_allSample_RSEM_genes_ExpReadCount.tst.gz
+# output: differential-gene-expression-project/data/GSE202853/GSE202853_allSample_RSEM_genes_ExpReadCount.txt.gz
 
 library(GEOquery)
 
